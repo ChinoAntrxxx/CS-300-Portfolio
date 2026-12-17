@@ -1,1 +1,4 @@
 # CS-300-Portfolio
+Looking back at this project, I designed an advising program that reads course data and prints a sorted list of courses that shows prerequisites. Then I compared the vector, hash table, and binary search tree to see the runtime and memory usage.  This gave me a clear way to look up the course number in the hash table.   This helped me understand how the data structure works and plan what the program will store and how to use the data in the code. 
+
+It was challenging, but I worked through the problem and tested one part of the program at a time. For example, I was fixing a file-path issue with the CSV because it wouldn't open, and I also had errors with brace lookups. These projects taught me to think more carefully, make better design choices, and write code that is easier to read and change. Using descriptive names, comments, and error messages will help me understand the program and make it easier to work with. 
